@@ -1,0 +1,7 @@
+C:\Users\06ahm\OneDrive\Desktop\RAÜ\RAÜ\obj\Debug\RAÜ.csprojAssemblyReference.cache
+C:\Users\06ahm\OneDrive\Desktop\RAÜ\RAÜ\obj\Debug\RAÜ.csproj.CoreCompileInputs.cache
+C:\Users\06ahm\OneDrive\Desktop\RAÜ\RAÜ\bin\Debug\RAÜ.exe.config
+C:\Users\06ahm\OneDrive\Desktop\RAÜ\RAÜ\bin\Debug\RAÜ.exe
+C:\Users\06ahm\OneDrive\Desktop\RAÜ\RAÜ\bin\Debug\RAÜ.pdb
+C:\Users\06ahm\OneDrive\Desktop\RAÜ\RAÜ\obj\Debug\RAÜ.exe
+C:\Users\06ahm\OneDrive\Desktop\RAÜ\RAÜ\obj\Debug\RAÜ.pdb
